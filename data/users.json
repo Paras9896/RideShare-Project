@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Paras",
+    "email": "sharmaparas9089@gmail.com",
+    "password": "1234"
+  },
+  {
+    "name": "Priyanshu",
+    "email": "sharma0030priyanshu@gmail.com",
+    "password": "1234"
+  },
+  {
+    "name": "Abhay",
+    "email": "prana3289@gmail.com",
+    "password": "$2b$10$V0Owv3w1Qgn9C4T6Twzbz.x508OQu2M1hyiW.0jTFiM1UcnIYkGiW"
+  },
+  {
+    "name": "manjeet",
+    "email": "man@gmail.com",
+    "password": "$2b$10$gUNB3QBCG06dDpQOIF3Xveg6e3f1eE3m.vC3Y29G02d1ox5hcq11e"
+  },
+  {
+    "name": "manjeet",
+    "email": "man@gmail.com",
+    "password": "$2b$10$/BNFo8bFUD0RR7pn9fys9.Ts22Bm6CvHbvdYEfvCis9ivCEdiYG4m"
+  },
+  {
+    "name": "manjeet",
+    "email": "man@gmail.com",
+    "password": "$2b$10$dZw8kQG6DIsEzw1l/MqBSOU.DX.nkEHs6P4yA/A2YuRl1yhMX1gF2"
+  },
+  {
+    "name": "dev",
+    "email": "dev1@gmail.com",
+    "password": "$2b$10$oRpmymiakPCyv5Qyxq63c.AD3UFzeOEGBdQln2P.X6w2JiPfyXkD6"
+  },
+  {
+    "name": "mit",
+    "email": "mit1@gmail.com",
+    "password": "$2b$10$/TjCjyEvWeBHs1WhzF04n.m6QU6YjWwjPgYLzuvsrKTGzpCpKT3Im"
+  },
+  {
+    "name": "sidhu",
+    "email": "sidhu1@gmail.com",
+    "password": "$2b$10$uy057nj/HK7UdvbKqESna.ZofsmaVWfxLDx0aWMedabHj80klYkhi"
+  },
+  {
+    "name": "harkirat",
+    "email": "har@gmail.com",
+    "password": "$2b$10$TuDLtnwMTtyzi/N8lQqTi.pmY4.dWmvz3Wu19e7wtbjFIXZr7Qg3K"
+  },
+  {
+    "name": "Roman",
+    "email": "ro@gmail.com",
+    "password": "$2b$10$4.VUeHxiKhuE/9UOPZxLe.0eEsUF0DxnT8QxgFp.oxufl1BRZVEe6"
+  },
+  {
+    "name": "big show",
+    "email": "big@gmail.com",
+    "password": "$2b$10$i528X6YAsAGf9aoOY7nMCeDpMiS0Ngqpoo2x0/4SHv3DVKxu5FsfG"
+  },
+  {
+    "name": "sanya",
+    "email": "sanya@gmail.com",
+    "password": "$2b$10$i3wngzzjAxfXFTz1Cs12Qep1xs5y/XIDMNuNy3dLRVG1Kn1.8dDp6",
+    "role": "passenger"
+  },
+  {
+    "name": "pandat",
+    "email": "pndt@gmail.com",
+    "password": "$2b$10$j7j6mhb0gc28qpJcoQ307O9KBYI68ZifC06SxKJobEnmo3SXRG6Pu",
+    "role": "driver"
+  }
+]

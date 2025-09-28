@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/driver.css">
+</head>
+<body>
+    <div id="outerdiv">
+        <div id="rightnavdiv">
+            <h3>RideShare</h3>
+        </div>
+        <div id="leftnavdiv">
+            <a href="#" id="ahome">Home</a>
+            <a href="#" id="listfindride">Find Rides</a>
+            <a href="#" id="apost">Post a Ride</a>
+            <a href="#">Notifications</a>
+            <div class="profile">
+                <div class="avatar-small" id="usernamefirstletter">A</div>
+                <span id="navusername"></span>
+            </div>
+        </div>
+    </div>
+    <div id="contentdiv">
+        <div id="contentdivpadd">
+            <h1 id="journeyheading">Share Your Journey</h1>
+            <p>Connect with fellow travelers and make your trips more affordable and enjoyable</p>
+            <div id="inputdatadiv">
+                <div id="inputdatadivpadd">
+                    <input type="text" id="departure" name="departure" placeholder="Enter departure location" required class="inputfeilds">
+                    <br><br>
+                    <input type="text" id="destination" name="destination" placeholder="Enter destination" required class="inputfeilds">
+                    <br><br>
+                    <input type="datetime-local" id="datetime" name="datetime" required class="inputfeilds">
+                    <br><br>
+                    <input type="number" id="seats" name="seats" placeholder="Enter number of seats" min="1" required class="inputfeilds">
+                    <br><br>
+                    <input type="number" id="price" name="price" placeholder="Enter price per seat" min="0" required class="inputfeilds">
+                    <br><br>
+                    <input type="text" id="vehicle" name="vehicle" placeholder="e.g. Sedan, SUV" class="inputfeilds">
+                    <br><br>
+                    <input type="text" id="luggage" name="luggage" placeholder="Luggage Space-> e.g. Small, Medium, Large" class="inputfeilds">
+                    <br>
+                    <br>
+                    <select id="pets" name="pets" class="inputfeilds">
+                        <option value="">Select Pet Allowance</option>
+                        <option value="Yes">Allowed</option>
+                        <option value="No">Not Allowed</option>
+                    </select><br><br>
+
+                    <button type="submit" id="publishbtn">Publish Ride</button>
+                </div>
+            </div>
+        </div>
+        <div>
+            <img src="https://1.bp.blogspot.com/-EyHd8enf9_A/XgTvH0zaEJI/AAAAAAADsWc/NCPT5c7SXf4XvYWBJgS4Y4T3Phevdi9vwCLcBGAsYHQ/s1600/hansom-cab-10.jpg" id="cabimg">
+        </div>
+    </div>
+
+    <section class="profile-section">
+        <div class="profile-card">
+            <div class="avatar" id="profileuserfirst">A</div>
+                <div class="profile-info">
+                    <h2 id="profileusername">Aniket Choudhary</h2>
+                    <p id="profileemail">aniket834choudhary@gmail.com</p>
+                </div>
+            </div>
+        </div>
+        <div class="cards-container">
+            <div id="cardbook">
+                <span class="icon">📄</span>
+                <h3>My Bookings</h3>
+                <p>View and manage your ride bookings</p>
+            </div>
+            <div id="card" >
+                <span class="icon">🚗</span>
+                <h3>My Rides</h3>
+                <p>View and manage your offered rides</p>
+            </div>
+            <div id="cardlogout">
+                <span class="icon">↩️</span>
+                <h3>Logout</h3>
+                <p>Sign out of your account</p>
+            </div>
+        </div>
+    </section>
+    <br>
+    <div id="myridediv">
+        <div id="routediv">
+            
+        </div>
+    </div>
+    <div id="editouterdiv">
+        <div id="editdiv">
+            
+        </div>
+    </div>
+
+    <div id="findridediv">
+        <div id="allridediv">
+
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+    <!-- <div id="ridefinddiv">
+        <div id="ridefindpadd">
+            <h1 id="journeyheading">Share Your Journey</h1>
+            <p>Connect with fellow travelers and make your trips more affordable and enjoyable</p>
+            <div id="inputdatafinddiv">
+                <div id="inputdatadivfindpadd">
+                    <input type="text" placeholder="From?" class="inputfeilds" id="frominput"><br><br>
+                    <input type="text" placeholder="To?" class="inputfeilds" id="toinput"><br><br>
+                    <input type="date" class="inputfeilds" class="inputfeilds"><br><br>
+                    <button id="ridebtn">Find Rides</button>
+                </div>
+            </div>
+        </div>
+        <div>
+            <img src="https://1.bp.blogspot.com/-EyHd8enf9_A/XgTvH0zaEJI/AAAAAAADsWc/NCPT5c7SXf4XvYWBJgS4Y4T3Phevdi9vwCLcBGAsYHQ/s1600/hansom-cab-10.jpg" id="cabimg">
+        </div>
+    </div>
+    <div id="matchridediv">
+        <div id="matchdatadiv">
+
+        </div>
+    </div>
+    <div id="bookridediv">
+        <div id="bookrideinnerdiv">
+
+        </div>
+    </div> -->
+
+
+    <script src="../js/driver.js"></script>
+</body>
+</html>

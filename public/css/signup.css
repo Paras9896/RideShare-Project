@@ -1,0 +1,65 @@
+body{
+    background-color: #f6f0f0;
+}
+#outerdiv {
+    display: flex;
+    background-color: white;
+    border-bottom: 1px solid #ccc;
+}
+#navtxt{
+    color: #ab107d;
+    font-size: 30px;
+    padding-left: 20px;
+}
+#cabimg{
+    width: 300px;
+    height: 200px;
+    border-radius: 10px;
+    margin-left: 200px;
+    margin-top: 40px;
+}
+#inputdiv {
+    margin-top: 20px;
+    border: 2px solid white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding-left: 10px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    height: 200px;
+    width: 250px;
+    background-color: white;
+    margin-left: 250px;
+
+}
+.inputfeilds{
+    height: 25px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 220px;
+    margin-left: 20px;
+}
+#signupbtn{
+    height: 25px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 225px;
+    background-color: #ab107d;
+    color: white;
+    margin-left: 20px;
+}
+#contentdiv{
+    display: flex;
+}
+#signhead{
+    font-size: 70px;
+    text-align: center;
+    justify-content: center;
+}
+#selectpassenger {
+    margin-left: 23px;
+}
+#selectdriver {
+    margin-left: 65px;
+}

@@ -1,0 +1,150 @@
+body{
+    background-color: #f6f0f0;
+}
+#outerdiv {
+    display: flex;
+    background-color: white;
+    border-bottom: 1px solid #ccc;
+}
+#navtxt{
+    color: #ab107d;
+    font-size: 30px;
+    padding-left: 20px;
+}
+#cabimg{
+    width: 300px;
+    height: 200px;
+    border-radius: 10px;
+    margin-left: 200px;
+    margin-top: 40px;
+}
+#inputdiv {
+    margin-top: 40px;
+    border: 2px solid white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding-left: 10px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    padding-top: 30px;
+    height: 160px;
+    width: 250px;
+    background-color: white;
+    margin-left: 250px;
+
+}
+.inputfeilds{
+    height: 25px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 220px;
+    margin-left: 20px;
+}
+#loginbtn{
+    height: 25px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 225px;
+    background-color: #ab107d;
+    color: white;
+    margin-left: 20px;
+}
+#contentdiv{
+    display: flex;
+}
+#loginhead{
+    font-size: 70px;
+    text-align: center;
+    justify-content: center;
+}
+#forgetdiv{
+    margin-top: 40px;
+    border: 2px solid white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding-left: 10px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    height: 180px;
+    width: 300px;
+    background-color: white;
+    margin-left: 250px;
+}
+#forgetbtn{
+    height: 25px;
+    width: 225px;
+    color: #ab107d;
+    margin-left: 20px;
+}
+#forgetdivouter{
+    display: flex;
+    display: none;
+}
+.otphead{
+    text-align: center;
+}
+#otpbtn{
+    height: 25px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 225px;
+    background-color: #ab107d;
+    color: white;
+}
+#inputforgetfields{
+    height: 25px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 220px;
+    margin-left: 15px;
+}
+#enterotpdiv{
+    display: flex;
+    display: none;
+}
+#enterotpdivpadd{
+    margin-top: 40px;
+    border: 2px solid white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding-left: 10px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    height: 180px;
+    width: 300px;
+    background-color: white;
+    margin-left: 250px;
+}
+#submitbtn{
+    height: 25px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 225px;
+    background-color: #ab107d;
+    color: white;
+}
+#newpassdiv{
+    display: flex;
+    display: none;
+}
+#newpassdivpadd{
+    margin-top: 40px;
+    border: 2px solid white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding-left: 10px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    height: 180px;
+    width: 300px;
+    background-color: white;
+    margin-left: 250px;
+}
+#newsubmitbtn{
+    height: 25px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 225px;
+    background-color: #ab107d;
+    color: white;
+}

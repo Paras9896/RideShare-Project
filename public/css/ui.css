@@ -1,0 +1,78 @@
+body{
+    background-color: #f6f0f0;
+}
+#outerdiv {
+    display: flex;
+    justify-content: space-between; /* Left and right section alag-alag side me */
+    align-items: center;           /* Vertically center */
+    padding: 10px 20px;
+    background-color: white;     /* Light background for navbar */
+    border-bottom: 1px solid #ccc; /* Simple border */
+}
+
+#rightnavdiv h3 {
+    margin: 0; /* Remove extra margin */
+    font-size: 24px;
+    color: #ab107d;
+}
+#listfindride{
+    color: #ab107d;
+}
+#leftnavdiv {
+    display: flex;
+    gap: 20px; /* Links ke beech space */
+}
+
+a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+}
+#journeyheading {
+    font-size: 40px;
+}
+a:hover {
+    color: #007bff; /* Hover color */
+}
+#contentdiv{
+    height: 400px;
+    width: 450px;
+    margin-left: 150px;
+    margin-top: 70px;
+    display: flex;
+}
+#inputdatadiv {
+    margin-top: 20px;
+    border: 2px solid white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    height: 200px;
+    width: 400px;
+    padding-top: 30px;
+    background-color: white;
+}
+.inputfeilds{
+    height: 25px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 350px;
+    margin-left: 20px;
+    
+}
+#ridebtn{
+    height: 25px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 350px;
+    background-color: #ab107d;
+    color: white;
+    margin-left: 20px;
+}
+#cabimg{
+    width: 400px;
+    height: 250px;
+    border-radius: 10px;
+    margin-left: 150px;
+    margin-top: 90px;
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/signup.css">
+</head>
+<body>
+    <div id="outerdiv">
+        <div id="navdiv">
+            <h2 id="navtxt">Book Your Cab</h2>
+        </div>
+    </div>
+    <h1 id="signhead">Sign Up</h1>
+    <div id="contentdiv">
+        <div id="inputdiv">
+            <div id="inputdivpadd">
+                <input type="text" placeholder="Enter Your Name" class="inputfeilds" id="username"><br><br>
+                <input type="email" placeholder="Enter Your Email" class="inputfeilds" id="useremail" required><br><br>
+                <input type="password" placeholder="Enter Your Password" class="inputfeilds" id="userpassword" pattern=".{8,}" title="Password must be at least 8 characters long" required><br><br>     
+                <label>
+                    <input type="radio" name="role" value="passenger" id="selectpassenger"> Passenger
+                </label>
+                <label>
+                    <input type="radio" name="role" value="driver" id="selectdriver"> Driver
+                </label>
+                <br><br>
+                <button id="signupbtn">Sign Up</button>
+            </div>
+        </div>
+        <div id="contentdivpadd">
+            <img src="https://1.bp.blogspot.com/-EyHd8enf9_A/XgTvH0zaEJI/AAAAAAADsWc/NCPT5c7SXf4XvYWBJgS4Y4T3Phevdi9vwCLcBGAsYHQ/s1600/hansom-cab-10.jpg" id="cabimg">
+        </div>
+    </div>
+    <script src="../js/signup.js"></script>
+</body>
+</html>

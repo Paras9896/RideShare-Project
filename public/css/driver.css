@@ -1,0 +1,376 @@
+body{
+    background-color: #f6f0f0;
+}
+#outerdiv {
+    display: flex;
+    justify-content: space-between; /* Left and right section alag-alag side me */
+    align-items: center;           /* Vertically center */
+    padding: 10px 20px;
+    background-color: white;     /* Light background for navbar */
+    border-bottom: 1px solid #ccc; /* Simple border */
+}
+
+#rightnavdiv h3 {
+    margin: 0; /* Remove extra margin */
+    font-size: 24px;
+    color: #ab107d;
+}
+#listfindride{
+    color: #ab107d;
+}
+#leftnavdiv {
+    display: flex;
+    gap: 20px; /* Links ke beech space */
+    align-items: center;
+}
+
+a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+}
+#journeyheading {
+    font-size: 40px;
+}
+a:hover {
+    color: #007bff; /* Hover color */
+}
+#contentdiv{
+    height: 400px;
+    width: 450px;
+    margin-left: 150px;
+    display: flex;
+}
+#inputdatadiv {
+    border: 2px solid white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    height: 400px;
+    width: 400px;
+    padding-top: 30px;
+    background-color: white;
+}
+.inputfeilds{
+    height: 25px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 350px;
+    margin-left: 20px;
+    
+}
+#publishbtn{
+    height: 25px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 350px;
+    background-color: #ab107d;
+    color: white;
+    margin-left: 20px;
+}
+#cabimg{
+    width: 400px;
+    height: 250px;
+    border-radius: 10px;
+    margin-left: 150px;
+    margin-top: 200px;
+}
+.profile {
+    display: flex;
+    align-items: center;
+}
+
+.avatar-small {
+    background: #ab107d;
+    color: #fff;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 8px;
+}
+.profile{
+    cursor: pointer;
+
+}
+
+.avatar-small {
+    background: #ab107d ;
+    color: #fff;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 8px;
+}
+
+/* Profile Section */
+.profile-section {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 40px;
+    display: none;
+}
+
+.profile-card {
+    background: #fff;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+.avatar {
+    background: #ab107d;
+    color: #fff;
+    font-size: 24px;
+    font-weight: bold;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 20px;
+}
+
+.profile-info h2 {
+    margin-bottom: 5px;
+}
+
+.cards-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    height: 150px;
+}
+
+#card {
+    background: #fff;
+    flex: 1;
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+#cardbook {
+    background: #fff;
+    flex: 1;
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+p{
+    font-size: 14px;
+    padding: 2px;
+}
+.card:hover {
+    transform: scale(1.05);
+}
+
+.icon {
+    font-size: 20px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+#cardlogout {
+    background: #fff;
+    flex: 1;
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: 0.3s ease;
+    background: #fff5f5;
+    color: #d32f2f;
+}
+#myridediv {
+    border: 2px solid white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    height: 400px;
+    width: 350px;
+    background-color: white;
+    margin: auto;
+    display: none;
+    overflow-y: scroll;
+}
+#routehead{
+    text-align: center;
+}
+.editbtn{
+    color: white;
+    background-color: #ab107d;
+    border: 1px solid #ab107d;
+    border-radius: 5px;
+    height: 25px;
+    width: 80px;
+}
+.deletebtn{
+    color: white;
+    background-color: #ab107d;
+    border: 1px solid #ab107d;
+    border-radius: 5px;
+    height: 25px;
+    width: 80px;
+
+}
+#outerdiv{
+    display: flex;
+}
+#editouterdiv{
+    border: 2px solid white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    height: 550px;
+    width: 400px;
+    padding-top: 30px;
+    background-color: white;
+    display: none;
+    margin:auto;
+}
+#editandsubmitbtn{
+    color: white;
+    background-color: #ab107d;
+    border: 1px solid #ab107d;
+    border-radius: 5px;
+    height: 35px;
+    width: 80px;
+    margin-left: 20px;
+}
+#backbtn{
+    color: white;
+    background-color: #ab107d;
+    border: 1px solid #ab107d;
+    border-radius: 5px;
+    height: 35px;
+    width: 80px;
+    margin-left: 180px;
+}
+#editsubmitouterdiv{
+    display: flex;
+}
+#idpara{
+    margin-left: 20px;
+    font-size: 15px;
+}
+#email{
+    margin-left: 20px;
+    font-size: 15px;
+}
+#findridediv{
+    border: 2px solid white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    height: 350px;
+    width: 350px;
+    background-color: white;
+    margin: auto;
+    display: none;
+    overflow-y: scroll;
+}
+
+
+
+
+
+
+
+
+/* #ridefinddiv{
+    height: 400px;
+    width: 450px;
+    margin-left: 150px;
+    margin-top: 70px;
+    display: flex;
+}
+#inputdatafinddiv {
+    margin-top: 20px;
+    border: 2px solid white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    height: 200px;
+    width: 400px;
+    padding-top: 30px;
+    background-color: white;
+}
+.inputfeilds{
+    height: 25px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 350px;
+    margin-left: 20px;
+    
+}
+#ridebtn{
+    height: 25px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 350px;
+    background-color: #ab107d;
+    color: white;
+    margin-left: 20px;
+}
+#cabimg{
+    width: 400px;
+    height: 250px;
+    border-radius: 10px;
+    margin-left: 150px;
+    margin-top: 90px;
+}
+.profile {
+  display: flex;
+  align-items: center;
+}
+
+.avatar-small {
+  background: #ab107d;
+  color: #fff;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 8px;
+}
+.profile{
+    cursor: pointer;
+
+}
+#inputdatadiv {
+    margin-top: 20px;
+    border: 2px solid white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    height: 200px;
+    width: 400px;
+    padding-top: 30px;
+    background-color: white;
+}
+.inputfeilds{
+    height: 25px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 350px;
+    margin-left: 20px;
+    
+} */
